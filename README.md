@@ -1,3 +1,4 @@
 # z_latihan2
 latihan baru lagi with my friend  
-hello too, tomorrow yes yes
+hello too, tomorrow yes yes  
+ok
