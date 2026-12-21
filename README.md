@@ -2,4 +2,5 @@
 latihan baru lagi with my friend  
 hello too, tomorrow yes yes  
 ok  
-update again
+update again  
+todayis
