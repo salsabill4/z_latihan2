@@ -3,4 +3,5 @@ latihan baru lagi with my friend
 hello too, tomorrow yes yes  
 ok  
 update again  
-todayis
+todayis  
+love option
